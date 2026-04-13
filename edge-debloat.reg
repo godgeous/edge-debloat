@@ -1,172 +1,374 @@
 Windows Registry Editor Version 5.00
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge]
-"HideFirstRunExperience"=dword:00000001
-"SearchInSidebarEnabled"=dword:00000002
-"HubsSidebarEnabled"=dword:00000000
-"ReadAloudEnabled"=dword:00000000
-"DiagnosticData"=dword:00000000
-"PinBrowserEssentialsToolbarButton"=dword:00000000
-"EdgeCollectionsEnabled"=dword:00000000
-"FavoritesBarEnabled"=dword:00000000
-"PersonalizationReportingEnabled"=dword:00000000
-"SplitScreenEnabled"=dword:00000000
-"ImplicitSignInEnabled"=dword:00000000
-"GuidedSwitchEnabled"=dword:00000000
-"EdgeDefaultProfileEnabled"="Default"
-"BrowserSignin"=dword:00000000
-"ShowMicrosoftRewards"=dword:00000000
-"AutoImportAtFirstRun"=dword:00000004
-"EdgeWorkspacesEnabled"=dword:00000000
-"EdgeWalletCheckoutEnabled"=dword:00000000
-"EdgeWalletEtreeEnabled"=dword:00000000
-"BuiltInDnsClientEnabled"=dword:00000000
-"AADWebSiteSSOUsingThisProfileEnabled"=dword:00000000
-"AccessibilityImageLabelsEnabled"=dword:00000000
-"AllowGamesMenu"=dword:00000000
-"BrowserAddProfileEnabled"=dword:00000000
-"BrowserGuestModeEnabled"=dword:00000000
-"ComposeInlineEnabled"=dword:00000000
-"ConfigureOnPremisesAccountAutoSignIn"=dword:00000000
-"ConfigureOnlineTextToSpeech"=dword:00000000
-"ConfigureShare"=dword:00000000
-"DefaultBrowserSettingsCampaignEnabled"=dword:00000000
-"Edge3PSerpTelemetryEnabled"=dword:00000000
-"EdgeEDropEnabled"=dword:00000000
-"SyncDisabled"=dword:00000001
-"WalletDonationEnabled"=dword:00000000
-"NonRemovableProfileEnabled"=dword:00000000
-"ImportOnEachLaunch"=dword:00000000
-"InAppSupportEnabled"=dword:00000000
-"LocalBrowserDataShareEnabled"=dword:00000000
-"LiveCaptionsAllowed"=dword:00000000
-"MSAWebSiteSSOUsingThisProfileAllowed"=dword:00000000
-"MicrosoftEdgeInsiderPromotionEnabled"=dword:00000000
-"MicrosoftEditorSynonymsEnabled"=dword:00000000
-"MicrosoftEditorProofingEnabled"=dword:00000000
-"RelatedWebsiteSetsEnabled"=dword:00000000
-"PaymentMethodQueryEnabled"=dword:00000000
-"PinningWizardAllowed"=dword:00000000
-"PromotionalTabsEnabled"=dword:00000000
-"QuickSearchShowMiniMenu"=dword:00000000
-"QuickViewOfficeFilesEnabled"=dword:00000000
-"RemoteDebuggingAllowed"=dword:00000000
-"ResolveNavigationErrorsUseWebService"=dword:00000000
-"RoamingProfileSupportEnabled"=dword:00000000
-"SearchForImageEnabled"=dword:00000000
-"SearchFiltersEnabled"=dword:00000000
-"SearchSuggestEnabled"=dword:00000000
-"SearchbarAllowed"=dword:00000000
-"SearchbarIsEnabledOnStartup"=dword:00000000
-"SharedLinksEnabled"=dword:00000000
-"ShowAcrobatSubscriptionButton"=dword:00000000
-"ShowOfficeShortcutInFavoritesBar"=dword:00000000
-"ShowRecommendationsEnabled"=dword:00000000
-"SpeechRecognitionEnabled"=dword:00000000
-"StandaloneHubsSidebarEnabled"=dword:00000000
-"TabServicesEnabled"=dword:00000000
-"TextPredictionEnabled"=dword:00000000
-"UploadFromPhoneEnabled"=dword:00000000
-"VisualSearchEnabled"=dword:00000000
-"NewTabPageSearchBox"="redirect"
-"PasswordGeneratorEnabled"=dword:00000000
-"PasswordManagerEnabled"=dword:00000000
-"PasswordMonitorAllowed"=dword:00000000
-"PasswordProtectionWarningTrigger"=dword:00000000
-"AlternateErrorPagesEnabled"=dword:00000000
-"AskBeforeCloseEnabled"=dword:00000000
-"AutofillAddressEnabled"=dword:00000000
-"AutofillCreditCardEnabled"=dword:00000000
-"AutofillMembershipsEnabled"=dword:00000000
-"AADWebSSOAllowed"=dword:00000000
-"AIGenThemesEnabled"=dword:00000000
-"AccessCodeCastEnabled"=dword:00000000
-"AdsTransparencyEnabled"=dword:00000000
-"EdgeAdminCenterEnabled"=dword:00000000
-"BingAdsSuppression"=dword:00000001
-"ConfigureDoNotTrack"=dword:00000001
-"EdgeAssetDeliveryServiceEnabled"=dword:00000000
-"EdgeShoppingAssistantEnabled"=dword:00000000
-"ExperimentationAndConfigurationServiceControl"=dword:00000000
-"NetworkPredictionOptions"=dword:00000002
-"UserFeedbackAllowed"=dword:00000000
-"WebWidgetAllowed"=dword:00000000
-"TyposquattingCheckerEnabled"=dword:00000000
-"TrackingPrevention"=dword:00000003
-"SigninInterceptionEnabled"=dword:00000000
-"SideSearchEnabled"=dword:00000000
-"ShowPDFDefaultRecommendationsEnabled"=dword:00000000
-"ShowHomeButton"=dword:00000000
-"ShoppingListEnabled"=dword:00000000
-"SafeBrowsingSurveysEnabled"=dword:00000000
-"SafeBrowsingDeepScanningEnabled"=dword:00000000
-"SafeBrowsingProxiedRealTimeChecksAllowed"=dword:00000000
-"PasswordDismissCompromisedAlertEnabled"=dword:00000000
-"MAMEnabled"=dword:00000000
-"HighEfficiencyModeEnabled"=dword:00000000
-"EdgeManagementEnabled"=dword:00000000
-"DesktopSharingHubEnabled"=dword:00000000
-"CopilotPageContextEnabled"=dword:00000000
-"ProactiveAuthWorkflowEnabled"=dword:00000000
-"CopilotPageContext"=dword:00000000
-"NewTabPageContentEnabled"=dword:00000000
-"NewTabPageAppLauncherEnabled"=dword:00000000
-"NewTabPageBingChatEnabled"=dword:00000000
-"NewTabPageQuickLinksEnabled"=dword:00000000
-"QRCodeGeneratorEnabled"=dword:00000000
-"TranslateEnabled"=dword:00000000
-"SpotlightExperiencesAndRecommendationsEnabled"=dword:00000000
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+
+; === APPLICATION GUARD SETTINGS ===
+; Disables syncing favorites in Application Guard isolated browsing sessions
 "ApplicationGuardFavoritesSyncEnabled"=dword:00000000
+; Disables passive mode for Application Guard (enterprise security feature)
+"ApplicationGuardPassiveModeEnabled"=dword:00000000
+; Disables traffic identification for Application Guard sessions
 "ApplicationGuardTrafficIdentificationEnabled"=dword:00000000
-"WebToBrowserSignInEnabled"=dword:00000000
-"SeamlessWebToBrowserSignInEnabled"=dword:00000000
-"EdgeAutofillMlEnabled"=dword:00000000
-"GenAILocalFoundationalModelSettings"=dword:00000001
-"PersonalizeTopSitesInCustomizeSidebarEnabled"=dword:00000000
-"ExtensionsPerformanceDetectorEnabled"=dword:00000000
-"PerformanceDetectorEnabled"=dword:00000000
-"EdgeEntraCopilotPageContext"=dword:00000000
-"MouseGestureEnabled"=dword:00000000
-"DisableScreenshots"=dword:00000000
-"WebCaptureEnabled"=dword:00000000
-"SpellcheckEnabled"=dword:00000000
-"AddressBarWorkSearchResultsEnabled"=dword:00000000
+; Blocks file uploads when using Application Guard mode
+"ApplicationGuardUploadBlockingEnabled"=dword:00000000
+
+; === SECURITY & THREAT PROTECTION ===
+; Disables typosquatting checker (warns about suspicious domain names)
+"TyposquattingCheckerEnabled"=dword:00000000
+; Disables scareware blocker protection
 "ScarewareBlockerProtectionEnabled"=dword:00000000
-"AddressBarTrendingSuggestEnabled"=dword:00000000
-"BuiltInAIAPIsEnabled"=dword:00000000
-"EdgeHistoryAISearchEnabled"=dword:00000000
-"NewTabPageAllowedBackgroundTypes"=dword:00000003
-"NewTabPageHideDefaultTopSites"=dword:00000001
+; Disables Windows Defender SmartScreen security feature
+"SmartScreenEnabled"=dword:00000000
+; Disables potentially unwanted application (PUA) detection in SmartScreen
+"SmartScreenPuaEnabled"=dword:00000000
+; Disables SmartScreen for trusted downloads
+"SmartScreenForTrustedDownloadsEnabled"=dword:00000000
+; Disables SmartScreen DNS requests for malicious site checking
+"SmartScreenDnsRequestsEnabled"=dword:00000000
+; Disables extended reporting for Safe Browsing
+"SafeBrowsingExtendedReportingEnabled"=dword:00000000
+; Disables Safe Browsing surveys
+"SafeBrowsingSurveysEnabled"=dword:00000000
+; Disables deep scanning for downloaded files
+"SafeBrowsingDeepScanningEnabled"=dword:00000000
+
+; === EXTENSIONS MANAGEMENT ===
+; Disables control over allowing extensions from other stores (enables manual management)
+"ControlDefaultStateOfAllowExtensionFromOtherStoresSettingEnabled"=dword:00000000
+; Allows external extensions to be installed (enables Chrome Web Store extensions)
+"BlockExternalExtensions"=dword:00000000
+; Disables extensions performance detector notifications
+"ExtensionsPerformanceDetectorEnabled"=dword:00000000
+
+; === WORKSPACES & PRODUCTIVITY FEATURES ===
+; Disables Edge Workspaces feature for team collaboration
+"EdgeWorkspacesEnabled"=dword:00000000
+; Disables gamer mode optimization features
+"GamerModeEnabled"=dword:00000000
+; Enables local foundational AI model settings (1=enabled)
+"GenAILocalFoundationalModelSettings"=dword:00000001
+
+; === SIGN-IN & ACCOUNT MANAGEMENT ===
+; Disables automatic sign-in prompts
+"ImplicitSignInEnabled"=dword:00000000
+; Disables linked account functionality
+"LinkedAccountEnabled"=dword:00000000
+; Disables proactive authentication workflow
+"ProactiveAuthWorkflowEnabled"=dword:00000000
+; Disables seamless web-to-browser sign-in
+"SeamlessWebToBrowserSignInEnabled"=dword:00000000
+; Disables web-to-browser sign-in prompts
+"WebToBrowserSignInEnabled"=dword:00000000
+; Disables Azure AD website single sign-on
+"AADWebSiteSSOUsingThisProfileEnabled"=dword:00000000
+; Disables browser sign-in completely
+"BrowserSignin"=dword:00000000
+; Disables browser guest mode
+"BrowserGuestModeEnabled"=dword:00000000
+; Disables proactive authentication
+"ProactiveAuthEnabled"=dword:00000000
+; Disables ambient authentication in private modes
+"AmbientAuthenticationInPrivateModesEnabled"=dword:00000000
+
+; === IMMERSIVE READER & ACCESSIBILITY ===
+; Disables grammar tools in Immersive Reader
+"ImmersiveReaderGrammarToolsEnabled"=dword:00000000
+; Disables picture dictionary in Immersive Reader
+"ImmersiveReaderPictureDictionaryEnabled"=dword:00000000
+; Disables accessibility image labels
+"AccessibilityImageLabelsEnabled"=dword:00000000
+; Disables live captions feature
+"LiveCaptionsAllowed"=dword:00000000
+; Disables live translation feature
+"LiveTranslationAllowed"=dword:00000000
+; Disables read aloud feature
+"ReadAloudEnabled"=dword:00000000
+
+; === EDGE MANAGEMENT & ENTERPRISE ===
+; Disables Edge management features for enterprise
+"EdgeManagementEnabled"=dword:00000000
+; Disables feedback for Edge management extensions
+"EdgeManagementExtensionsFeedbackEnabled"=dword:00000000
+; Disables Mobile Application Management (MAM)
+"MAMEnabled"=dword:00000000
+; Disables non-removable profile feature
+"NonRemovableProfileEnabled"=dword:00000000
+
+; === PASSWORD MANAGEMENT ===
+; Disables built-in password manager
+"PasswordManagerEnabled"=dword:00000000
+; Disables password monitoring for breached passwords
+"PasswordMonitorAllowed"=dword:00000000
+; Disables password export functionality
+"PasswordExportEnabled"=dword:00000000
+; Disables automatic password generation
+"PasswordGeneratorEnabled"=dword:00000000
+; Disables password reveal option
+"PasswordRevealEnabled"=dword:00000000
+; Disables password sharing between devices
+"PasswordSharingEnabled"=dword:00000000
+; Disables password leak detection
+"PasswordLeakDetectionEnabled"=dword:00000000
+
+; === PERFORMANCE & OPTIMIZATION ===
+; Disables browser performance detector notifications
+"PerformanceDetectorEnabled"=dword:00000000
+; Disables startup boost feature for faster browser launch
 "StartupBoostEnabled"=dword:00000000
+; Disables background mode (keeps browser running when closed)
 "BackgroundModeEnabled"=dword:00000000
-"DefaultBrowserSettingEnabled"=dword:00000000
-"AllowSystemNotifications"=dword:00000000
-"AutoplayAllowed"=dword:00000000
-"DefaultNotificationsSetting"=dword:00000002
-"ClickOnceEnabled"=dword:00000000
+; Disables related website sets feature
+"RelatedWebsiteSetsEnabled"=dword:00000000
+
+; === NEW TAB PAGE CUSTOMIZATION ===
+; Allows custom backgrounds (3=allows custom images)
+"NewTabPageAllowedBackgroundTypes"=dword:00000003
+; Disables app launcher on new tab page
+"NewTabPageAppLauncherEnabled"=dword:00000000
+; Disables Bing Chat integration on new tab page
+"NewTabPageBingChatEnabled"=dword:00000000
+; Disables Microsoft content on new tab page
+"NewTabPageContentEnabled"=dword:00000000
+; Hides default top sites from new tab page
+"NewTabPageHideDefaultTopSites"=dword:00000001
+; Disables prerendering of new tab page content
 "NewTabPagePrerenderEnabled"=dword:00000000
+; Disables quick links on new tab page
+"NewTabPageQuickLinksEnabled"=dword:00000000
+; Sets new tab page to blank instead of MSN/Bing content
+"NewTabPageLocation"="about:blank"
+
+; === AI & SEARCH FEATURES ===
+; Disables Microsoft Search in Bing provider in address bar
+"AddressBarMicrosoftSearchInBingProviderEnabled"=dword:00000000
+; Disables AI-generated themes
+"AIGenThemesEnabled"=dword:00000000
+; Disables search suggestions in address bar
+"SearchSuggestEnabled"=dword:00000000
+; Disables math solver feature
+"MathSolverEnabled"=dword:00000000
+; Disables Edge history AI search
+"EdgeHistoryAISearchEnabled"=dword:00000000
+; Disables quick answers feature
+"QuickAnswersEnabled"=dword:00000000
+; Disables local AI providers
+"LocalProvidersEnabled"=dword:00000000
+
+; === MICROSOFT SERVICES INTEGRATION ===
+; Disables games menu integration
+"AllowGamesMenu"=dword:00000000
+; Disables alternate error pages from Microsoft services
+"AlternateErrorPagesEnabled"=dword:00000000
+; Forces automatic HTTPS upgrades (1=enabled for security)
+"AutomaticHttpsDefault"=dword:00000001
+; Suppresses Bing ads (1=enabled to block ads)
+"BingAdsSuppression"=dword:00000001
+; Disables Compose inline writing assistance
+"ComposeInlineEnabled"=dword:00000000
+; Enables Do Not Track requests (1=enabled for privacy)
+"ConfigureDoNotTrack"=dword:00000001
+; Disables cryptocurrency wallet features
+"CryptoWalletEnabled"=dword:00000000
+; Forces HTTPS upgrades when available (1=enabled for security)
+"HttpsUpgradesEnabled"=dword:00000001
+
+; === EDGE SPECIFIC FEATURES ===
+; Disables Edge 3P SERP telemetry
+"Edge3PSerpTelemetryEnabled"=dword:00000000
+; Disables Edge asset delivery service
+"EdgeAssetDeliveryServiceEnabled"=dword:00000000
+; Disables Edge Collections feature
+"EdgeCollectionsEnabled"=dword:00000000
+; Disables Edge Discover feature
+"EdgeDiscoverEnabled"=dword:00000000
+; Disables Edge Drop file sharing feature
+"EdgeEDropEnabled"=dword:00000000
+; Disables Edge image enhancement features
+"EdgeEnhanceImagesEnabled"=dword:00000000
+; Disables Edge Follow feature for content creators
+"EdgeFollowEnabled"=dword:00000000
+; Disables Edge Shopping Assistant
+"EdgeShoppingAssistantEnabled"=dword:00000000
+; Disables Edge Wallet checkout functionality
+"EdgeWalletCheckoutEnabled"=dword:00000000
+; Disables Edge Wallet Etree feature
+"EdgeWalletEtreeEnabled"=dword:00000000
+
+; === EXPERIMENTATION & CONFIGURATION ===
+; Disables Microsoft's experimentation and configuration service
+"ExperimentationAndConfigurationServiceControl"=dword:00000000
+; Disables forced sync (prevents automatic sync activation)
+"ForceSync"=dword:00000000
+
+; === SIDEBAR & UI FEATURES ===
+; Disables Hubs sidebar feature
+"HubsSidebarEnabled"=dword:00000000
+; Disables standalone Hubs sidebar
+"StandaloneHubsSidebarEnabled"=dword:00000000
+; Disables image editor service integration
+"ImageEditorServiceEnabled"=dword:00000000
+; Disables in-app support features
+"InAppSupportEnabled"=dword:00000000
+
+; === INTERNET EXPLORER INTEGRATION ===
+; Disables Internet Explorer integration (0=no IE mode)
 "InternetExplorerIntegrationLevel"=dword:00000000
-"InternetExplorerIntegrationReloadInIEModeAllowed"=dword:00000000
-"HideInternetExplorerRedirectUXForIncompatibleSitesEnabled"=dword:00000001
-"FamilySafetySettingsEnabled"=dword:00000000
-"Microsoft365CopilotChatIconEnabled"=dword:00000000
-"HttpsOnlyMode"="force_enabled"
-"LiveVideoTranslationEnabled"=dword:00000000
-"ShareBrowsingHistoryWithCopilotSearchAllowed"=dword:00000000
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\SyncTypesListDisabled]
-"1"="favorites"
-"2"="settings"
-"3"="passwords"
-"4"="addressesAndMore"
-"5"="extensions"
-"6"="history"
-"7"="openTabs"
-"8"="edgeWallet"
-"9"="collections"
-"10"="apps"
-"11"="edgeFeatureUsage"
+; === MICROSOFT EDITOR & WRITING TOOLS ===
+; Disables Microsoft Editor proofreading
+"MicrosoftEditorProofingEnabled"=dword:00000000
+; Disables Microsoft Editor synonym suggestions
+"MicrosoftEditorSynonymsEnabled"=dword:00000000
+; Disables spell checking
+"SpellcheckEnabled"=dword:00000000
+; Disables text prediction
+"TextPredictionEnabled"=dword:00000000
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\EdgeUpdate]
+; === OFFICE & PRODUCTIVITY INTEGRATION ===
+; Disables Microsoft Office menu integration
+"MicrosoftOfficeMenuEnabled"=dword:00000000
+; Disables Outlook Hub menu
+"OutlookHubMenuEnabled"=dword:00000000
+; Disables Office shortcut in favorites bar
+"ShowOfficeShortcutInFavoritesBar"=dword:00000000
 
-"CreateDesktopShortcutDefault"=dword:00000000
+; === PAYMENTS & SHOPPING ===
+; Disables payment method queries
+"PaymentMethodQueryEnabled"=dword:00000000
+; Disables autofill for credit cards
+"AutofillCreditCardEnabled"=dword:00000000
+; Disables shopping list feature
+"ShoppingListEnabled"=dword:00000000
+; Disables parcel tracking notifications
+"ParcelTrackingEnabled"=dword:00000000
+
+; === PERSONALIZATION & RECOMMENDATIONS ===
+; Disables personalization reporting to Microsoft
+"PersonalizationReportingEnabled"=dword:00000000
+; Disables personalized top sites in sidebar customization
+"PersonalizeTopSitesInCustomizeSidebarEnabled"=dword:00000000
+; Disables picture-in-picture overlay
+"PictureInPictureOverlayEnabled"=dword:00000000
+; Disables promotional tabs
+"PromotionalTabsEnabled"=dword:00000000
+; Disables download location prompts (auto-downloads to default folder)
+"PromptForDownloadLocation"=dword:00000000
+; Disables Microsoft Rewards integration
+"ShowMicrosoftRewards"=dword:00000000
+; Disables content recommendations
+"ShowRecommendationsEnabled"=dword:00000000
+
+; === ERROR HANDLING & WEB SERVICES ===
+; Disables web service for resolving navigation errors
+"ResolveNavigationErrorsUseWebService"=dword:00000000
+
+; === SHARING & COLLABORATION ===
+; Disables shared links feature
+"SharedLinksEnabled"=dword:00000000
+; Disables Acrobat subscription button
+"ShowAcrobatSubscriptionButton"=dword:00000000
+
+; === SPEECH & VOICE ===
+; Disables speech recognition features
+"SpeechRecognitionEnabled"=dword:00000000
+
+; === TAB MANAGEMENT ===
+; Disables tab service for cloud tab syncing
+"TabServiceEnabled"=dword:00000000
+
+; === TRANSLATION ===
+; Enables translation feature (1=enabled - useful to keep)
+"TranslateEnabled"=dword:00000001
+
+; === TRAVEL & LOCATION ===
+; Disables travel assistance features
+"TravelAssistanceEnabled"=dword:00000000
+
+; === MOBILE INTEGRATION ===
+; Disables upload from phone feature
+"UploadFromPhoneEnabled"=dword:00000000
+
+; === URL & DIAGNOSTIC DATA ===
+; Disables URL diagnostic data collection
+"UrlDiagnosticDataEnabled"=dword:00000000
+; Disables user feedback collection
+"UserFeedbackAllowed"=dword:00000000
+
+; === VISUAL SEARCH & WIDGETS ===
+; Disables visual search feature
+"VisualSearchEnabled"=dword:00000000
+; Disables web widgets
+"WebWidgetAllowed"=dword:00000000
+
+; === WALLET & DONATIONS ===
+; Disables wallet donation feature
+"WalletDonationEnabled"=dword:00000000
+
+; === DEFAULT PERMISSION SETTINGS ===
+; Blocks geolocation by default (2=block)
+"DefaultGeolocationSetting"=dword:00000002
+; Blocks notifications by default (2=block)
+"DefaultNotificationsSetting"=dword:00000002
+; Blocks local fonts access by default (2=block)
+"DefaultLocalFontsSetting"=dword:00000002
+; Blocks sensors access by default (2=block)
+"DefaultSensorsSetting"=dword:00000002
+; Blocks serial port access by default (2=block)
+"DefaultSerialGuardSetting"=dword:00000002
+
+; === TELEMETRY & REPORTING ===
+; Disables cloud reporting of browsing data
+"CloudReportingEnabled"=dword:00000000
+; Disables diagnostic data collection
+"DiagnosticData"=dword:00000000
+; Disables device activity heartbeat
+"DeviceActivityHeartbeatEnabled"=dword:00000000
+; Disables device metrics reporting
+"DeviceMetricsReportingEnabled"=dword:00000000
+; Disables general heartbeat telemetry
+"HeartbeatEnabled"=dword:00000000
+; Disables log upload to Microsoft
+"LogUploadEnabled"=dword:00000000
+; Disables metrics reporting
+"MetricsReportingEnabled"=dword:00000000
+; Clears app inventory reporting
+"ReportAppInventory"=""
+; Disables device activity times reporting
+"ReportDeviceActivityTimes"=dword:00000000
+; Disables device app info reporting
+"ReportDeviceAppInfo"=dword:00000000
+; Disables device system info reporting
+"ReportDeviceSystemInfo"=dword:00000000
+; Disables device users reporting
+"ReportDeviceUsers"=dword:00000000
+; Clears website telemetry reporting
+"ReportWebsiteTelemetry"=""
+
+; === CLOUD STORAGE ===
+; Disables OneDrive integration (1=disabled)
+"DriveDisabled"=dword:00000001
+
+; === BROWSER SETTINGS ===
+; Disables built-in DNS client
+"BuiltInDnsClientEnabled"=dword:00000000
+; Disables default browser setting prompts
+"DefaultBrowserSettingEnabled"=dword:00000000
+
+; === SYNC SETTINGS ===
+; Completely disables Edge sync functionality
+"SyncDisabled"=dword:00000001
+
+; === INSIDER & PROMOTIONAL CONTENT ===
+; Disables Microsoft Edge Insider promotions
+"MicrosoftEdgeInsiderPromotionEnabled"=dword:00000000
+
+; === FORCED EXTENSION INSTALLATION ===
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\ExtensionInstallForcelist]
+; uBlock Origin - Ad blocker
+"1"="odfafepnkmbhccpbejgmiehpchacaeak"
+; SponsorBlock - YouTube sponsor segment blocker  
+"2"="djkjpnciiommncecmdefpdllknjdmmmo"
+; YouTube NonStop - Prevents "Video paused. Continue watching?" dialog
+"3"="kkacdgacpkediooahopgcbdahlpipheh"
+; BitWarden - Password manager
+"4"="ihknoknoahjhldmpdoajjdkfjhddgpcd"
