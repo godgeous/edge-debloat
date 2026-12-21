@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Force-installs uBlock Origin Lite - ad blocker.
+; Edge does not let you remove it while this is set.
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\ExtensionInstallForcelist]
+"1"="cimighlppcgcoapaliogpjjdehbnofhn"

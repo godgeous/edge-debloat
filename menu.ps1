@@ -41,7 +41,9 @@ while ($true) {
     Write-Host ''
     Write-Host '  ================ EDGE DEBLOAT ================' -ForegroundColor Cyan
     Write-Host '   1. Clean up Edge (start here)'
-    Write-Host '   2. Add ad blocker, SponsorBlock and Bitwarden'
+    Write-Host '  2a. Add ad blocker (uBlock Origin Lite)'
+    Write-Host '  2b. Add SponsorBlock (skips sponsor parts in YouTube)'
+    Write-Host '  2c. Add Bitwarden (password manager)'
     Write-Host '   3. Turn sign-in, sync and Drive back on'
     Write-Host '   4. Block Microsoft ad and tracking addresses (whole PC)'
     Write-Host '   5. Unblock those addresses'
@@ -50,13 +52,15 @@ while ($true) {
     Write-Host '   8. Open the guide'
     Write-Host '   0. Exit'
     Write-Host ''
-    $choice = Read-Host '  Type a number and press Enter'
+    $choice = Read-Host '  Type a choice (like 1 or 2a) and press Enter'
     if ($null -eq $choice) { break }
     switch ($choice.Trim()) {
         '1' { if (Confirm-Step 'Turns off Edge sign-in, sync, shopping, news and spell checking.',
                 'Back up your Edge profile first (see the guide): it may be deleted.',
                 'Edge will say "Managed by your organization".') { Add-Settings 'Edge_Debloat.reg' } }
-        '2' { if (Confirm-Step 'Installs three extensions. You cannot remove them in Edge until you undo.') { Add-Settings 'Optional_Extensions.reg' } }
+        '2a' { if (Confirm-Step 'Installs the ad blocker. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_AdBlocker.reg' } }
+        '2b' { if (Confirm-Step 'Installs SponsorBlock. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_SponsorBlock.reg' } }
+        '2c' { if (Confirm-Step 'Installs Bitwarden. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_Bitwarden.reg' } }
         '3' { if (Confirm-Step 'Turns sign-in, sync and Drive back on. Use after option 1.') { Add-Settings 'Restore_SignIn_Sync_Drive.reg' } }
         '4' { if (Confirm-Step 'Affects every program on this PC. A backup of the hosts file is made.') { Set-Hosts Install } }
         '5' { Set-Hosts Remove }
@@ -68,6 +72,6 @@ while ($true) {
                 'and Edge stops saving passwords. Export your passwords first.' 'YES') { Add-Settings 'Optional_Disable_Security.reg' } }
         '8' { Start-Process explorer.exe -ArgumentList ('"{0}"' -f (Join-Path $PSScriptRoot 'guide.html')) }
         '0' { exit 0 }
-        default { Write-Host '  Please type one of the numbers shown.' }
+        default { Write-Host '  Please type one of the choices shown.' }
     }
 }

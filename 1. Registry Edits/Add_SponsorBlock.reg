@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Force-installs SponsorBlock for YouTube.
+; Edge does not let you remove it while this is set.
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\ExtensionInstallForcelist]
+"2"="mbmgnelfcpoecdepckhlhegpcehmpmji"

@@ -12,12 +12,12 @@ This is an unofficial project, not made or endorsed by Microsoft. It does **not*
 
 ## Easy way: the menu
 
-1. [Download **edge-debloat-v1.1.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
+1. [Download **edge-debloat-v1.2.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
 2. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
 3. Right-click it again, choose **Extract All**, then **Extract**.
 4. Read [Before you start](#before-you-start) below.
 5. Double-click **`Start-Here.bat`**. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
-6. Click **Yes**, then type a number and press Enter. Each choice explains itself and asks before changing anything.
+6. Click **Yes**, then type a choice and press Enter. Each choice explains itself and asks before changing anything.
 
 The ZIP also contains **`guide.html`**: double-click it to read this guide in your web browser, even offline.
 
@@ -27,15 +27,15 @@ Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge s
 
 **1. The ZIP in your Downloads folder.** Your icon and "Type" may differ, depending on your unzip program.
 
-![The downloaded file edge-debloat-v1.1.zip](images/screenshot-zip.png)
+![The downloaded file edge-debloat-v1.2.zip](images/screenshot-zip.png)
 
 **2. After Extract All.** Double-click `Start-Here.bat`. Windows may hide the `.bat` ending, so look for the type **Windows Batch File**.
 
 ![The extracted folder, with Start-Here.bat at the bottom](images/screenshot-folder.png)
 
-**3. The menu.** Type a number and press Enter.
+**3. The menu.** Type a choice, such as `1` or `2a`, and press Enter.
 
-![The Edge Debloat menu with choices 1 to 8 and 0](images/screenshot-menu.png)
+![The Edge Debloat menu with its numbered choices](images/screenshot-menu.png)
 
 **4. It asks before changing anything.** Type `y` to go ahead, or just press Enter to go back.
 
@@ -65,7 +65,9 @@ The rest of this page shows how to do each step by hand.
 |---|---|---|
 | `Edge_Debloat.reg` | The main clean-up | Yes |
 | `Restore_SignIn_Sync_Drive.reg` | Turns sign-in, sync and Drive back on | Only if you want them |
-| `Optional_Extensions.reg` | Installs an ad blocker (uBlock Origin Lite), SponsorBlock and the Bitwarden password manager | Optional |
+| `Add_AdBlocker.reg` | Installs the ad blocker, uBlock Origin Lite | Optional |
+| `Add_SponsorBlock.reg` | Installs SponsorBlock, which skips sponsor parts in YouTube | Optional |
+| `Add_Bitwarden.reg` | Installs the Bitwarden password manager | Optional |
 | `Optional_Disable_Security.reg` | Turns off protections | **Not recommended** |
 | `Undo_Edge_Debloat.reg` | Removes the settings | To undo |
 
@@ -120,7 +122,7 @@ Always work in the extracted folder, not inside the ZIP.
 
 Some rows may show a warning such as "unknown" or "deprecated", or be ignored. That is expected: some settings are retired or work only on business PCs. [SETTINGS.md](SETTINGS.md) marks which ones.
 
-**Optional extras:** repeat steps 3 to 5 with `Restore_SignIn_Sync_Drive.reg` or `Optional_Extensions.reg`. Apply them **after** the main file.
+**Optional extras:** repeat steps 3 to 5 with `Restore_SignIn_Sync_Drive.reg` or any of `Add_AdBlocker.reg`, `Add_SponsorBlock.reg` and `Add_Bitwarden.reg`. Apply them **after** the main file.
 
 ### The main changes you will notice
 
