@@ -66,7 +66,7 @@ while ($true) {
             } }
         '7' { if (Confirm-Step 'RISK: turns off scam, download and leaked-password protection,',
                 'and Edge stops saving passwords. Export your passwords first.' 'YES') { Add-Settings 'Optional_Disable_Security.reg' } }
-        '8' { Start-Process notepad.exe -ArgumentList ('"{0}"' -f (Join-Path $PSScriptRoot 'README.md')) }
+        '8' { Start-Process explorer.exe -ArgumentList ('"{0}"' -f (Join-Path $PSScriptRoot 'guide.html')) }
         '0' { exit 0 }
         default { Write-Host '  Please type one of the numbers shown.' }
     }

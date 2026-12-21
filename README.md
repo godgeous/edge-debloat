@@ -12,12 +12,14 @@ This is an unofficial project, not made or endorsed by Microsoft. It does **not*
 
 ## Easy way: the menu
 
-1. [Download **edge-debloat-v1.0.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
+1. [Download **edge-debloat-v1.1.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
 2. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
 3. Right-click it again, choose **Extract All**, then **Extract**.
 4. Read [Before you start](#before-you-start) below.
 5. Double-click **`Start-Here.bat`**. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 6. Click **Yes**, then type a number and press Enter. Each choice explains itself and asks before changing anything.
+
+The ZIP also contains **`guide.html`**: double-click it to read this guide in your web browser, even offline.
 
 Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge settings, the menu saves a copy in a `backups` folder.
 
@@ -25,7 +27,7 @@ Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge s
 
 **1. The ZIP in your Downloads folder.** Your icon and "Type" may differ, depending on your unzip program.
 
-![The downloaded file edge-debloat-v1.0.zip](images/screenshot-zip.png)
+![The downloaded file edge-debloat-v1.1.zip](images/screenshot-zip.png)
 
 **2. After Extract All.** Double-click `Start-Here.bat`. Windows may hide the `.bat` ending, so look for the type **Windows Batch File**.
 
@@ -196,6 +198,12 @@ Undo removes the values these files set. It does not bring back a value you had 
 | The window closes or shows an access error | Click **Yes** on the permission box, or run it as administrator |
 | Antivirus warns about the hosts file | It is reacting to blocked Microsoft addresses. Remove the block if you are not sure |
 | You want spell check back | Open `regedit`, go to `HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge`, delete `SpellcheckEnabled` |
+
+## Does this stop OneDrive?
+
+No. The registry files only set Microsoft Edge policies, and the default blocklist has no OneDrive or Microsoft sign-in addresses. The OneDrive app, File Explorer syncing and your Windows sign-in are left alone. What changes is inside Edge: you cannot sign in to the browser, sync is off and Edge's Drive feature is off. You can still open OneDrive on the web and sign in to the website.
+
+If you turn on more groups in the blocklist yourself, especially the sign-in group, that can affect the whole PC.
 
 ## Security note
 
