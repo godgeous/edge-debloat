@@ -201,6 +201,11 @@ Undo removes the values these files set. It does not bring back a value you had 
 
 The main file leaves SmartScreen and password protections alone. `Optional_Disable_Security.reg` turns them off and makes you easier to trick with scam sites and unsafe downloads. Export your saved passwords before using it.
 
+## Contributors
+
+- [@godgeous](https://github.com/godgeous): maintainer of this version
+- [@marlock9](https://github.com/marlock9): author of the original edge-debloat
+
 ## Credits
 
 - Forked from [marlock9/edge-debloat](https://github.com/marlock9/edge-debloat)
