@@ -21,6 +21,24 @@ This is an unofficial project, not made or endorsed by Microsoft. It does **not*
 
 Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge settings, the menu saves a copy in a `backups` folder.
 
+### What it looks like
+
+**1. The ZIP in your Downloads folder.** Your icon and "Type" may differ, depending on your unzip program.
+
+![The downloaded file edge-debloat-v1.0.zip](images/screenshot-zip.png)
+
+**2. After Extract All.** Double-click `Start-Here.bat`. Windows may hide the `.bat` ending, so look for the type **Windows Batch File**.
+
+![The extracted folder, with Start-Here.bat at the bottom](images/screenshot-folder.png)
+
+**3. The menu.** Type a number and press Enter.
+
+![The Edge Debloat menu with choices 1 to 8 and 0](images/screenshot-menu.png)
+
+**4. It asks before changing anything.** Type `y` to go ahead, or just press Enter to go back.
+
+![The confirmation shown after choosing 1](images/screenshot-confirm.png)
+
 The rest of this page shows how to do each step by hand.
 
 ---
