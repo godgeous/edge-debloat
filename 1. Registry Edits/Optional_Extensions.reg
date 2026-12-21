@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Force-installs extensions. Edge does not let you remove them while these are set.
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\ExtensionInstallForcelist]
+; uBlock Origin Lite - ad blocker
+"1"="cimighlppcgcoapaliogpjjdehbnofhn"
+; SponsorBlock for YouTube
+"2"="mbmgnelfcpoecdepckhlhegpcehmpmji"
+; YouTube NonStop comes from the Chrome Web Store. Edge only force-installs it on
+; domain-joined PCs, so it is disabled here.
+; "3"="nlkaejimjacpillmajjnopmpbkbnocid;https://clients2.google.com/service/update2/crx"
+; Bitwarden password manager
+"4"="jbkfoedolllekgbhcbcoahefnbanhhlh"

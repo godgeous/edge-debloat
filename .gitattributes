@@ -1,1 +1,4 @@
-*.reg  diff
+*.reg diff -text
+*.bat -text
+*.ps1 -text
+*.txt -text

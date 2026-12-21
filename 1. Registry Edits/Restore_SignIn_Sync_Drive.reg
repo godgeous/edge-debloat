@@ -1,0 +1,25 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+
+; Keep ad/content limiting settings intact, but restore Microsoft account access,
+; OneDrive access, and Store-related sign-in functionality.
+
+; === RESTORE SIGN-IN / ACCOUNT ACCESS ===
+"ImplicitSignInEnabled"=dword:00000001
+"LinkedAccountEnabled"=dword:00000001
+"ProactiveAuthWorkflowEnabled"=dword:00000001
+"SeamlessWebToBrowserSignInEnabled"=dword:00000001
+"WebToBrowserSignInEnabled"=dword:00000001
+"AADWebSiteSSOUsingThisProfileEnabled"=dword:00000001
+"BrowserSignin"=dword:00000001
+"ProactiveAuthEnabled"=dword:00000001
+
+; Optional: keep guest mode disabled if you still want a locked-down setup.
+; "BrowserGuestModeEnabled" remains unchanged in the original file.
+
+; === RESTORE ONEDRIVE ACCESS ===
+"DriveDisabled"=dword:00000000
+
+; === RESTORE EDGE/ACCOUNT SYNC ONLY IF YOU WANT FULL MICROSOFT ACCOUNT FEATURES ===
+"SyncDisabled"=dword:00000000

@@ -1,17 +1,178 @@
-# edge-debloat
-Registry key to disable (most of) the bloat in Microsoft Edge. I did it just for me, but decided to share. **I don't need any browser functionality other than just being a browser**, so I disabled many "features" one may find missing. In this case look how to customize registry key for yourself. Page with description of all policies: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies
+# Edge Debloat
 
-# Before installation
-Starting Edge after adding this registry key *may* delete your profile because of explicitly setting one profile, so do a backup of profile directory first. To find your profile's directory, look at the page `edge://version/`, value of `Profile path:`.
-I'd appreciate feedback on this.
+![Edge Debloat: make Microsoft Edge just a browser](images/banner.png)
 
-# Installation
-Download edge-debloat.reg from `main` branch and install it with admin privilegies.
-Run Edge, go to `edge://policy/` page and press `Reload Policies` button.
-You have to `Reload Policies` after every update.
+Make Microsoft Edge behave like a plain browser: no sign-in prompts, no sync, no shopping pop-ups, no news feed, and less data sent to Microsoft.
 
-# Updates
-I'm trying to keep this policy up-to-date with newly releasing changes described on this page: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel
+**No experience needed.** Follow the steps in order. Everything can be undone.
 
-# Contributing
-If you think I missed something important, or I disabled something important (mainly I'd care about security functions), feel free to create issues/pull requests
+This is an unofficial project, not made or endorsed by Microsoft. It does **not** change how you sign in to Windows, and it will not turn a Microsoft account into a local account.
+
+---
+
+## Contents
+
+1. [What is in the box](#what-is-in-the-box)
+2. [Words you will see](#words-you-will-see)
+3. [Before you start](#before-you-start)
+4. [Download](#download)
+5. [Part 1: change Edge](#part-1-change-edge)
+6. [Part 2: block Microsoft addresses (optional)](#part-2-block-microsoft-addresses-optional)
+7. [Undo everything](#undo-everything)
+8. [If something goes wrong](#if-something-goes-wrong)
+9. [Every setting explained](SETTINGS.md)
+
+## What is in the box
+
+**Folder `1. Registry Edits`** (changes Edge only)
+
+| File | What it does | Do you need it? |
+|---|---|---|
+| `Edge_Debloat.reg` | The main clean-up | Yes |
+| `Restore_SignIn_Sync_Drive.reg` | Turns sign-in, sync and Drive back on | Only if you want them |
+| `Optional_Extensions.reg` | Installs an ad blocker (uBlock Origin Lite), SponsorBlock and the Bitwarden password manager | Optional |
+| `Optional_Disable_Security.reg` | Turns off protections | **Not recommended** |
+| `Undo_Edge_Debloat.reg` | Removes the settings | To undo |
+
+**Folder `2. Hosts Blocker`** (affects the whole PC)
+
+| File | What it does |
+|---|---|
+| `categorized_microsoft_hosts.txt` | The list of addresses to block, in groups |
+| `install_hosts_entries.bat` | Double-click to start blocking |
+| `remove_last_installed_hosts_block.bat` | Double-click to stop blocking |
+| `hosts-blocker.ps1` | Does the work for the two files above. You do not need to open it |
+
+The older `edge-debloat.reg` from the original project is also kept in this repository. You do not need it.
+
+## Words you will see
+
+| Word | Meaning |
+|---|---|
+| Registry | Windows' list of settings |
+| `.reg` file | A list of settings that gets added to the registry when you double-click it |
+| `.bat` file | A small program that runs when you double-click it |
+| `.ps1` file | A PowerShell script. Double-clicking usually does **not** run it |
+| Administrator | Permission to change the whole PC. Windows asks you with a Yes/No box |
+| Hosts file | A file that tells your PC where internet addresses lead. Pointing one at `0.0.0.0` blocks it |
+
+## Before you start
+
+1. **Save your passwords and bookmarks.** In Edge, export favourites and passwords. Keep the password file private and delete it when you are done.
+2. **Back up your Edge profile.** Type `edge://version` in the address bar, find **Profile path**, close Edge and copy that folder somewhere safe. The original project warns that applying its policies may delete your profile.
+3. **Make a restore point.** Press Start, type `restore point`, open **Create a restore point**, then click **Create**. If the button is greyed out, click **Configure** and turn protection on first.
+4. **Is this a work or school PC?** Ask your IT team first.
+
+After this, Edge says **"Managed by your organization"**. That is normal: it means settings were applied through the registry.
+
+## Download
+
+1. At the top of this page, click the green **Code** button, then **Download ZIP**.
+2. Open your **Downloads** folder.
+3. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
+4. Right-click the ZIP again, choose **Extract All**, then **Extract**.
+
+Always work in the extracted folder, not inside the ZIP.
+
+**Want to read a file first?** (Good idea.) Right-click it, choose **Show more options**, then **Edit**. It opens in Notepad and nothing runs.
+
+## Part 1: change Edge
+
+1. Close all Edge windows.
+2. Open the folder `1. Registry Edits`.
+3. Double-click **`Edge_Debloat.reg`**.
+4. Windows asks for permission: click **Yes**.
+5. A warning about the registry appears: click **Yes**, then **OK**.
+6. Open Edge, type `edge://policy` in the address bar and press Enter.
+7. Click **Reload policies**. You should see a list of settings.
+
+Some rows may show a warning such as "unknown" or "deprecated", or be ignored. That is expected: some settings are retired or work only on business PCs. [SETTINGS.md](SETTINGS.md) marks which ones.
+
+**Optional extras:** repeat steps 3 to 5 with `Restore_SignIn_Sync_Drive.reg` or `Optional_Extensions.reg`. Apply them **after** the main file.
+
+### The main changes you will notice
+
+- You cannot sign in to Edge, and sync is off.
+- New tabs are blank (on work or school PCs). On home PCs the news feed and links are switched off.
+- Shopping, rewards, sidebar, Collections and similar extras are off.
+- **Spell checking is off**, and so are search suggestions.
+- Read Aloud, live captions and image descriptions are off. If you rely on any of these, do not apply the file without removing those lines.
+- Websites are blocked from using your location and sending notifications.
+
+## Part 2: block Microsoft addresses (optional)
+
+Skip this if you are unsure. It affects every program on your PC.
+
+**What is blocked by default:** advertising and tracking, telemetry (usage data), and Microsoft Rewards addresses. Other groups are listed but switched off.
+
+### Turn it on
+
+1. Open the folder `2. Hosts Blocker`.
+2. Double-click **`install_hosts_entries.bat`**.
+3. If you see **"Windows protected your PC"**, read the file first as described above. If you are happy, click **More info**, then **Run anyway**.
+4. Click **Yes** when asked for permission.
+5. Wait for `Installed ... entries`, then press any key.
+
+A backup of your hosts file is made next to the original, and running the file again does not create duplicates.
+
+### Turn it off
+
+Double-click **`remove_last_installed_hosts_block.bat`** and follow the same steps.
+
+### Block more, or less
+
+Open `categorized_microsoft_hosts.txt` in Notepad. A line starting with `#` is off.
+
+- To block it, delete the `# ` at the start of the line.
+- To allow it, put `# ` back.
+
+Save, then run `install_hosts_entries.bat` again. Change one group at a time: the groups marked **HIGH** risk can stop updates or sign-in.
+
+### Running the PowerShell script yourself
+
+You do not need this; the `.bat` files do it for you. If you prefer:
+
+1. Press Start, type `powershell`, right-click **Windows PowerShell**, choose **Run as administrator**.
+2. Type `cd`, a space, then drag the `2. Hosts Blocker` folder into the window and press Enter.
+3. To block, paste this and press Enter:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\hosts-blocker.ps1 -Action Install
+```
+
+To unblock:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\hosts-blocker.ps1 -Action Remove
+```
+
+`-ExecutionPolicy Bypass` lets this one run of the script go ahead. It does not change your PC's setting.
+
+## Undo everything
+
+1. In `1. Registry Edits`, double-click **`Undo_Edge_Debloat.reg`** and click **Yes**.
+2. If you used Part 2, double-click **`remove_last_installed_hosts_block.bat`**.
+3. Restart your PC.
+
+Undo removes the values these files set. It does not bring back a value you had set differently before; use your restore point for that.
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| A website or app stopped working | Run the remove file in Part 2, then try again |
+| Extensions will not install | Check that `edge.microsoft.com` is not in your hosts file (the remove file clears blocks this tool added) |
+| Nothing changed in Edge | Close every Edge window, open `edge://policy`, click **Reload policies** |
+| The window closes or shows an access error | Click **Yes** on the permission box, or run it as administrator |
+| Antivirus warns about the hosts file | It is reacting to blocked Microsoft addresses. Remove the block if you are not sure |
+| You want spell check back | Open `regedit`, go to `HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge`, delete `SpellcheckEnabled` |
+
+## Security note
+
+The main file leaves SmartScreen and password protections alone. `Optional_Disable_Security.reg` turns them off and makes you easier to trick with scam sites and unsafe downloads. Export your saved passwords before using it.
+
+## Credits
+
+- Forked from [marlock9/edge-debloat](https://github.com/marlock9/edge-debloat)
+- Hosts list adapted from [this gist by niutech](https://gist.github.com/niutech/1f1c1518ce0eba7e8d429c812d39493d)
+- [Microsoft Edge policy list](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies)

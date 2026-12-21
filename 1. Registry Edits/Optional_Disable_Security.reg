@@ -1,0 +1,36 @@
+Windows Registry Editor Version 5.00
+
+; WARNING: turns off SmartScreen, typosquatting and scareware warnings, download
+; scanning and the built-in password manager, including leaked-password alerts.
+; Apply only if you have replacements and accept the extra risk.
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+
+; Disables typosquatting checker (warns about suspicious domain names)
+"TyposquattingCheckerEnabled"=dword:00000000
+; Disables scareware blocker protection
+"ScarewareBlockerProtectionEnabled"=dword:00000000
+; Disables Windows Defender SmartScreen security feature
+"SmartScreenEnabled"=dword:00000000
+; Disables potentially unwanted application (PUA) detection in SmartScreen
+"SmartScreenPuaEnabled"=dword:00000000
+; Disables SmartScreen for trusted downloads
+"SmartScreenForTrustedDownloadsEnabled"=dword:00000000
+; Disables SmartScreen DNS requests for malicious site checking
+"SmartScreenDnsRequestsEnabled"=dword:00000000
+; Disables deep scanning for downloaded files
+"SafeBrowsingDeepScanningEnabled"=dword:00000000
+; Disables built-in password manager
+"PasswordManagerEnabled"=dword:00000000
+; Disables password monitoring for breached passwords
+"PasswordMonitorAllowed"=dword:00000000
+; Disables password export functionality
+"PasswordExportEnabled"=dword:00000000
+; Disables automatic password generation
+"PasswordGeneratorEnabled"=dword:00000000
+; Disables password reveal option
+"PasswordRevealEnabled"=dword:00000000
+; Disables password sharing between devices
+"PasswordSharingEnabled"=dword:00000000
+; Disables password leak detection
+"PasswordLeakDetectionEnabled"=dword:00000000
