@@ -10,6 +10,21 @@ This is an unofficial project, not made or endorsed by Microsoft. It does **not*
 
 ---
 
+## Easy way: the menu
+
+1. [Download **edge-debloat-v1.0.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
+2. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
+3. Right-click it again, choose **Extract All**, then **Extract**.
+4. Read [Before you start](#before-you-start) below.
+5. Double-click **`Start-Here.bat`**. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+6. Click **Yes**, then type a number and press Enter. Each choice explains itself and asks before changing anything.
+
+Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge settings, the menu saves a copy in a `backups` folder.
+
+The rest of this page shows how to do each step by hand.
+
+---
+
 ## Contents
 
 1. [What is in the box](#what-is-in-the-box)
@@ -67,10 +82,7 @@ After this, Edge says **"Managed by your organization"**. That is normal: it mea
 
 ## Download
 
-1. At the top of this page, click the green **Code** button, then **Download ZIP**.
-2. Open your **Downloads** folder.
-3. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
-4. Right-click the ZIP again, choose **Extract All**, then **Extract**.
+Get the ZIP from the [latest release](https://github.com/godgeous/edge-debloat/releases/latest), then unblock and extract it as in steps 2 and 3 of [the easy way](#easy-way-the-menu).
 
 Always work in the extracted folder, not inside the ZIP.
 
