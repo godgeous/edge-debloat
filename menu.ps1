@@ -41,6 +41,7 @@ while ($true) {
     Write-Host ''
     Write-Host '  ================ EDGE DEBLOAT ================' -ForegroundColor Cyan
     Write-Host '   1. Clean up Edge (start here)'
+    Write-Host '  1b. Stronger lock: block account login in every profile'
     Write-Host '  2a. Add ad blocker (uBlock Origin Lite)'
     Write-Host '  2b. Add SponsorBlock (skips sponsor parts in YouTube)'
     Write-Host '  2c. Add Bitwarden (password manager)'
@@ -58,6 +59,7 @@ while ($true) {
         '1' { if (Confirm-Step 'Turns off Edge sign-in, sync, shopping, news and spell checking.',
                 'Back up your Edge profile first (see the guide): it may be deleted.',
                 'Edge will say "Managed by your organization".') { Add-Settings 'Edge_Debloat.reg' } }
+        '1b' { if (Confirm-Step 'Refuses every Microsoft account login in Edge, signs out profiles that are signed in,','and stops new profiles being added. Use after option 1. Undo with option 3 or 6.') { Add-Settings 'Optional_Strict_SignIn_Block.reg' } }
         '2a' { if (Confirm-Step 'Installs the ad blocker. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_AdBlocker.reg' } }
         '2b' { if (Confirm-Step 'Installs SponsorBlock. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_SponsorBlock.reg' } }
         '2c' { if (Confirm-Step 'Installs Bitwarden. You cannot remove it in Edge until you undo.') { Add-Settings 'Add_Bitwarden.reg' } }

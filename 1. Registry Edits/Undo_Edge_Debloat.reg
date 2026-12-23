@@ -147,6 +147,9 @@ Windows Registry Editor Version 5.00
 "PasswordRevealEnabled"=-
 "PasswordSharingEnabled"=-
 "PasswordLeakDetectionEnabled"=-
+"RestrictSigninToPattern"=-
+"BrowserAddProfileEnabled"=-
+"MSAWebSiteSSOUsingThisProfileAllowed"=-
 
 [HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge\ExtensionInstallForcelist]
 "1"=-

@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Stricter lock on Microsoft account login in Edge. Apply AFTER Edge_Debloat.reg.
+; Undo with Restore_SignIn_Sync_Drive.reg or Undo_Edge_Debloat.reg.
+
+[HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge]
+
+; Any account that does not match this pattern is refused, and profiles already signed in are signed out.
+; The pattern matches no real account.
+"RestrictSigninToPattern"=".*@blocked\\.invalid"
+; Stops people adding new profiles from the profile menu or Settings
+"BrowserAddProfileEnabled"=dword:00000000
+; Stops profiles reusing a Microsoft account found on the PC to sign in to Microsoft websites
+"MSAWebSiteSSOUsingThisProfileAllowed"=dword:00000000

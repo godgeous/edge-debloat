@@ -12,7 +12,7 @@ This is an unofficial project, not made or endorsed by Microsoft. It does **not*
 
 ## Easy way: the menu
 
-1. [Download **edge-debloat-v1.2.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
+1. [Download **edge-debloat-v1.3.zip** from the latest release](https://github.com/godgeous/edge-debloat/releases/latest).
 2. Right-click the ZIP, choose **Properties**, tick **Unblock** if you see it, then click **OK**.
 3. Right-click it again, choose **Extract All**, then **Extract**.
 4. Read [Before you start](#before-you-start) below.
@@ -27,7 +27,7 @@ Choose **1** to clean up Edge, or **6** to undo. Before changing existing Edge s
 
 **1. The ZIP in your Downloads folder.** Your icon and "Type" may differ, depending on your unzip program.
 
-![The downloaded file edge-debloat-v1.2.zip](images/screenshot-zip.png)
+![The downloaded file edge-debloat-v1.3.zip](images/screenshot-zip.png)
 
 **2. After Extract All.** Double-click `Start-Here.bat`. Windows may hide the `.bat` ending, so look for the type **Windows Batch File**.
 
@@ -65,6 +65,7 @@ The rest of this page shows how to do each step by hand.
 |---|---|---|
 | `Edge_Debloat.reg` | The main clean-up | Yes |
 | `Restore_SignIn_Sync_Drive.reg` | Turns sign-in, sync and Drive back on | Only if you want them |
+| `Optional_Strict_SignIn_Block.reg` | Stronger lock: refuses every Microsoft account login in Edge and stops new profiles | Optional |
 | `Add_AdBlocker.reg` | Installs the ad blocker, uBlock Origin Lite | Optional |
 | `Add_SponsorBlock.reg` | Installs SponsorBlock, which skips sponsor parts in YouTube | Optional |
 | `Add_Bitwarden.reg` | Installs the Bitwarden password manager | Optional |
@@ -200,6 +201,18 @@ Undo removes the values these files set. It does not bring back a value you had 
 | The window closes or shows an access error | Click **Yes** on the permission box, or run it as administrator |
 | Antivirus warns about the hosts file | It is reacting to blocked Microsoft addresses. Remove the block if you are not sure |
 | You want spell check back | Open `regedit`, go to `HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Edge`, delete `SpellcheckEnabled` |
+
+## Stronger lock: block account login in every profile (optional)
+
+The main file already turns off Edge sign-in. This extra file (menu choice **1b**) also:
+
+- refuses any account at the login box, and signs out profiles that are already signed in;
+- stops people adding new profiles from the profile menu or Settings;
+- stops a profile using a Microsoft account found on the PC to sign in to Microsoft websites.
+
+Apply it after the main file. To reverse it, use choice **3** (turn sign-in back on) or **6** (undo everything).
+
+It only controls Edge. You can still type a password into a website's own login page, and Windows and other Microsoft apps are not affected. I tested that the settings are written and removed on dummy settings, not on a live Edge.
 
 ## Does this stop OneDrive?
 

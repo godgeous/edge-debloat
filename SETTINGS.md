@@ -333,3 +333,11 @@ These descriptions have not been tested setting by setting on a PC. To see what 
 | `PasswordRevealEnabled` | No "show password" button |  |
 | `PasswordSharingEnabled` | No password sharing | Not listed |
 | `PasswordLeakDetectionEnabled` | RISK: no leaked-password check | Not listed |
+
+## Optional_Strict_SignIn_Block.reg
+
+| Setting | What it does | Note |
+|---|---|---|
+| `RestrictSigninToPattern` | Refuses any account that does not match a pattern no real account matches, and signs out profiles already signed in |  |
+| `BrowserAddProfileEnabled` | Stops people adding new profiles from the profile menu or Settings |  |
+| `MSAWebSiteSSOUsingThisProfileAllowed` | Stops profiles using a Microsoft account found on the PC to sign in to Microsoft websites |  |

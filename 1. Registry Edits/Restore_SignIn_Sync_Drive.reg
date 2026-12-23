@@ -14,6 +14,9 @@ Windows Registry Editor Version 5.00
 "AADWebSiteSSOUsingThisProfileEnabled"=dword:00000001
 "BrowserSignin"=dword:00000001
 "ProactiveAuthEnabled"=dword:00000001
+"RestrictSigninToPattern"=-
+"BrowserAddProfileEnabled"=dword:00000001
+"MSAWebSiteSSOUsingThisProfileAllowed"=dword:00000001
 
 ; Optional: keep guest mode disabled if you still want a locked-down setup.
 ; "BrowserGuestModeEnabled" remains unchanged in the original file.
